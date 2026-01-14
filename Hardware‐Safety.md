@@ -40,7 +40,7 @@ Locate the physical jumper pins on the Extension Board (near the edge).
 1. [ ] Is the Main Board firmly seated on the Extension Board? 
 2. [ ] If using the Extension Board, is the jumper set to the correct voltage (3.3V or 5V)? 
 3. [ ] Are there any loose wires touching the metal shielding on the Main Board? 
-4. [ ] Are you using a high-quality Micro-USB cable? (Cheap cables often cause "Board not found" errors due to voltage drops). 
+4. [ ] Are you using a high-quality Micro-USB cable? (Cheap cables often cause "_Board not found_" errors due to voltage drops). 
 
 ## 🆘 "I think I fried it..."
 
