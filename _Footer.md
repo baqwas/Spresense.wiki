@@ -20,7 +20,7 @@
 
 <p align="center">
   <sub>
-    &copy; 2026 <b>baqwas</b>. Distributed under the MIT License. <br>
+    &copy; 2026 <b>ParkCircus Productions</b>; All Rights Reserved. Distributed under the MIT License. <br>
     Sony&reg; and Spresence&trade; are trademarks of Sony Semiconductor Solutions Corporation.
   </sub>
 </p>
