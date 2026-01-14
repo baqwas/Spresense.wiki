@@ -1,6 +1,6 @@
 # Welcome!
 
-This Wiki, by baqwas on using Sony Spresence, is designed to accompany our YouTube series, helping beginners transition from basic "Hello World" sketches to advanced Edge AI and High-Resolution Audio solutions. 
+This Wiki, by baqwas on using Sony Spresence, is designed to accompany our YouTube series, helping beginners transition from basic "_Hello World_" sketches to advanced Edge AI and High-Resolution Audio solutions. 
 ## 🗺️ Learning Roadmap
 
 We have categorized our projects by difficulty to help you progress through the Sony Spresence ecosystem. 
