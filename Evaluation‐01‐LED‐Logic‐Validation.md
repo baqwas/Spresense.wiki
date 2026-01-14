@@ -28,5 +28,5 @@ During the development of this evaluation, initial attempts were made to utilize
 
 **Why this matters:**
 - **Portability:** This version works regardless of specific SDK path configurations or OS-specific linker behaviors.
-- **Reliability:** It uses the stable `Arduino.h` core, ensuring that beginners can achieve a "First Light" success without fighting environment variables.
-- **Transparency:** We prioritize a functional "Heartbeat" over proprietary driver implementation for initial hardware validation.
+- **Reliability:** It uses the stable ``Arduino.h`` core, ensuring that beginners can achieve a "_First Light_" success without fighting environment variables.
+- **Transparency:** We prioritize a functional "_Heartbeat_" over proprietary driver implementation for initial hardware validation. 
