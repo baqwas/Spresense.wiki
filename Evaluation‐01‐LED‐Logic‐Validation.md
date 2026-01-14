@@ -3,10 +3,6 @@
 ## 📋 Project Overview
 This project validates the physical logic of the Sony Spresence Main Board. It uses the universal `digitalWrite()` method to ensure compatibility across different Linux environments (specifically Ubuntu) where native Sony driver paths may vary.
 
-* **Author:** Matha Goram
-* **Copyright:** ParkCircus Productions
-* **License:** MIT
-
 ---
 
 ## 🔬 Technical Specifications
@@ -23,4 +19,14 @@ This project validates the physical logic of the Sony Spresence Main Board. It u
 ## 🛠️ Prerequisites
 - Sony Spresence Board Package installed via Arduino IDE 2.3+.
 - User added to the `dialout` group: `sudo usermod -a -G dialout $USER`.
-- Board connected to the **Main** micro-USB port.
+- Board connected to the **Main** micro-USB port. 
+
+---
+
+### 🔍 Developer's Note: The `<led.h>` vs. `digitalWrite()` Pivot
+During the development of this evaluation, initial attempts were made to utilize the native Sony Spresence `<led.h>` library. However, due to specific linker challenges within the Ubuntu/Linux environment—where the compiler failed to resolve references to `led_initialize()`—the decision was made to pivot to the universal Arduino `digitalWrite()` method. 
+
+**Why this matters:**
+- **Portability:** This version works regardless of specific SDK path configurations or OS-specific linker behaviors.
+- **Reliability:** It uses the stable `Arduino.h` core, ensuring that beginners can achieve a "First Light" success without fighting environment variables.
+- **Transparency:** We prioritize a functional "Heartbeat" over proprietary driver implementation for initial hardware validation.
