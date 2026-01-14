@@ -10,6 +10,7 @@ _Focus: Environment setup and understanding the 1.8V logic architecture._
 
 * [**Getting Started: Installation & Tooling**](https://www.google.com/search?q=Getting-Started) – Setting up Arduino IDE and the Spresence SDK. 
 * [**Digital I/O & LEDs**](https://www.google.com/search?q=Blink-and-Beyond) – Controlling the 4 onboard LEDs and external buttons. 
+  * [Hardware Logic Validation](Evaluation‐01‐LED‐Logic‐Validation)
 * [**The 1.8V Warning**](https://www.google.com/search?q=Hardware-Safety) – Essential reading on voltage levels to avoid damaging your board. 
 
 ### 🟡 Level 2: Core Features (Intermediate) 
