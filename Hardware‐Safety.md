@@ -1,7 +1,10 @@
-<h1 data-path-to-node="3">⚠️ Hardware Safety &amp; Voltage Guide</h1><p data-path-to-node="4">The Sony Spresence is a high-performance professional board. Unlike many hobbyist boards, it operates on <b data-path-to-node="4" data-index-in-node="105">1.8V CMOS logic</b>. Before you plug in your first jumper wire, please read this guide to ensure you don't accidentally "magic smoke" your hardware.</p><hr data-path-to-node="5"><h2 data-path-to-node="6">⚡ The Golden Rule: 1.8V vs. 3.3V/5V</h2><div class="horizontal-scroll-wrapper"><div class="table-block-component"><response-element class="" ng-version="0.0.0-PLACEHOLDER"><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----><!---->
-Component | Logic Voltage | Warning
--- | -- | --
-Main Board Pins | 1.8V Only | NEVER connect 3.3V or 5V signals directly to these pins.
+# ⚠️ Hardware Safety &amp; Voltage Guide 
+
+The Sony Spresence is a high-performance professional board. Unlike many hobbyist boards, it operates on **1.8V CMOS** logic. Before you plug in your first jumper wire, please read this guide to ensure you don't accidentally "_magic smoke_" your hardware. 
+## ⚡ The Golden Rule: 1.8V vs. 3.3V/5V 
+
+Component | Logic Voltage | Warning 
+---|---|--- 
+Main Board Pins | 1.8V Only | NEVER connect 3.3V or 5V signals directly to these pins. 
 Extension Board Pins | 3.3V or 5V | Configurable via a physical jumper on the board.
 
-</div><div _ngcontent-ng-c505145960="" hide-from-message-actions="" class="table-footer hide-from-message-actions"></div></div></table-block></response-element></div></div>
