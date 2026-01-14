@@ -15,6 +15,7 @@
 ### 📂 Evaluation Projects
 * **Level 1: Basics**
     * [Blink & Digital I/O](Blink-Project)
+    * [LED Logic Validation](Evaluation‐01‐LED‐Logic‐Validation)
     * [Multi-Core Hello World](Multicore-Basics)
 * **Level 2: Core Features**
     * [GNSS / GPS Tracking](GPS-Project)
