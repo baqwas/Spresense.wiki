@@ -16,15 +16,15 @@ Connecting a standard HC-SR04 Ultrasonic sensor (5V) or a basic DHT11 (3.3V/5V) 
 
 The Extension Board is your "_shield_" against high voltages. It includes level shifters to bridge the gap between the Spresence and the outside world. 
 
-1. The Voltage Jumper 
+### The Voltage Jumper 
 
 Locate the physical jumper pins on the Extension Board (near the edge). 
 
-* 3.3V Position: Set here for most modern sensors (BMP280, OLED displays, etc.). 
+* **3.3V Position**: Set here for most modern sensors (BMP280, OLED displays, etc.). 
 
-* 5V Position: Set here for legacy sensors or specific 5V modules. 
+* **5V Position**: Set here for legacy sensors or specific 5V modules. 
 
-2. Powering the Board 
+### Powering the Board 
 
 * **Micro-USB** (Main Board): Used for data, debugging, and powering the board while coding. 
 * **Micro-USB** (Extension Board): Provides extra current for power-hungry applications (like driving speakers or multiple sensors). 
