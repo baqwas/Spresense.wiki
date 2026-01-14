@@ -26,3 +26,21 @@ _Focus: Multicore processing and Machine Learning._
 
 * [**Multicore Programming**](https://www.google.com/search?q=Subcore-Processing) – Offloading tasks (like DSP) to the 5 sub-cores. 
 * [**Edge AI with Edge Impulse**](https://www.google.com/search?q=TinyML-Spresence) – Deploying sound and image recognition models. 
+
+## 📋 Project Roadmap (Kanban) 
+
+Want to see what we are currently building for the channel? Check out our live [**Project Board**](https://www.google.com/search?q=https://github.com/users/baqwas/projects/1). 
+
+* **To Do**: Planned tutorials based on viewer requests. 
+* **In Progress**: Code currently being written and filmed. 
+* **Done**: Completed projects with links to YouTube videos and source code. 
+
+## 🤝 How to Use This Wiki 
+
+* **Follow the Videos**: Each page corresponds to a video on the [Baqwas YouTube Channel]. 
+* **Clone the Code**: Use the scripts in the /examples folder of this repo. 
+* **Contribute**: Found a bug or a typo? Feel free to open an Issue or submit a Pull Request! 
+
+[!IMPORTANT] Hardware Tip: Always remember that the Spresence Main Board pins operate at 1.8V. Use the Extension Board if you need to interface with standard 3.3V or 5V sensors!
+
+
