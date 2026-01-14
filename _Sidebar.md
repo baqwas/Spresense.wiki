@@ -1,0 +1,38 @@
+### 🚀 Quick Start
+* **[Home](Home)**
+* **[Getting Started](Getting-Started)**
+* **[Hardware Safety Guide](Hardware-Safety)**
+
+---
+
+### 🔌 Hardware & Wiring
+* **[Common Sensors & Wiring](Common-Sensors-&-Wiring)**
+* **[Extension Board Setup](Extension-Board)**
+* **[Power Management](Power)**
+
+---
+
+### 📂 Evaluation Projects
+* **Level 1: Basics**
+    * [Blink & Digital I/O](Blink-Project)
+    * [Multi-Core Hello World](Multicore-Basics)
+* **Level 2: Core Features**
+    * [GNSS / GPS Tracking](GPS-Project)
+    * [High-Res Audio](Audio-Project)
+    * [Camera Capture](Camera-Project)
+* **Level 3: Intermediate**
+    * [Edge AI Sound ID](Edge-AI-Project)
+    * [SD Card Data Logging](SD-Logging)
+
+---
+
+### 📺 Resources
+* [YouTube Tutorial Series](https://youtube.com/@baqwas)
+* [Spresence Official Docs](https://developer.sony.com/develop/spresence/)
+* [Roadmap / Kanban Board](https://github.com/baqwas/spresence/projects)
+
+---
+
+### 🛠️ Community
+* [How to Contribute](Contributing)
+* [Report a Bug](https://github.com/baqwas/spresence/issues)
