@@ -24,7 +24,7 @@
 * **Level 3: Intermediate**
     * [Edge AI Sound ID](Edge-AI-Project) 
     * [SD Card Data Logging](SD-Logging) 
-      *[GNSS Telemetry](Evaluation‐03‐Redundant‐GNSS‐Telemetry)
+      * [GNSS Telemetry](Evaluation‐03‐Redundant‐GNSS‐Telemetry)
 
 ---
 
