@@ -24,6 +24,7 @@
 * **Level 3: Intermediate**
     * [Edge AI Sound ID](Edge-AI-Project)
     * [SD Card Data Logging](SD-Logging)
+      *[GNSS Telemetry](https://github.com/baqwas/Spresense/wiki/Evaluation%E2%80%9003%E2%80%90Redundant%E2%80%90GNSS%E2%80%90Telemetry)
 
 ---
 
