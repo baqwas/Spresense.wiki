@@ -19,6 +19,7 @@
     * [Multi-Core Hello World](Multicore-Basics)
 * **Level 2: Core Features**
     * [GNSS / GPS Tracking](GPS-Project)
+    * [μSD Card](Multicore‐SD‐I-O‐Architecture)
     * [High-Res Audio](Audio-Project)
     * [Camera Capture](Camera-Project)
 * **Level 3: Intermediate**
