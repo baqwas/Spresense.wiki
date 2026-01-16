@@ -21,7 +21,7 @@
     * [GNSS / GPS Tracking](GPS-Project)
     * [μSD Card](Multicore‐SD‐I-O‐Architecture)
     * [High-Res Audio](Audio-Project)
-    * [Camera](Camera-Project)
+    * [Camera](Camera‐Project)
       * [Camera Streamer](06‐Camera‐Streamer)
 * **Level 3: Intermediate**
     * [Edge AI Sound ID](Edge-AI-Project) 
