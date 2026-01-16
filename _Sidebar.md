@@ -27,6 +27,8 @@
     * [Edge AI Sound ID](Edge-AI-Project) 
     * [SD Card Data Logging](SD-Logging) 
       * [GNSS Telemetry](Evaluation‐03‐Redundant‐GNSS‐Telemetry)
+    * [Multicore]()
+      * [Camera](Camera‐Distributed‐Multicore)
 
 ---
 
