@@ -14,6 +14,7 @@
 | Camera input | Dedicated parallel interface 
 ## Spresense extension board 
 <img width="1200" height="675" alt="Spresense_Extention-Board" src="https://github.com/user-attachments/assets/c4938e0c-61de-4daa-9269-ad8f2fa70226" /> 
+
 ## Camera Board 
 
 
