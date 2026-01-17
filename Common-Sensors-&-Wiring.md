@@ -12,3 +12,9 @@
 | Analog input | 2 ch (0.7 V range) 
 | GNSS | <ul><li>GPS(L1 C/A)</li><li>GLONASS(L1OF)</li><li>BeiDou(B1)</li><li>Galileo(E1 CBOC)</li><li>QZSS(L1 C/A L1 S)</li><li>SBAS(L1 C/A)</li> 
 | Camera input | Dedicated parallel interface 
+## Spresense extension board 
+<img width="1200" height="675" alt="Spresense_Extention-Board" src="https://github.com/user-attachments/assets/c4938e0c-61de-4daa-9269-ad8f2fa70226" /> 
+## Camera Board 
+
+
+
