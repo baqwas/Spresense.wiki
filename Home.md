@@ -42,6 +42,10 @@ Want to see what we are currently building for the channel? Check out our live [
 * **Clone the Code**: Use the scripts in the /examples folder of this repo. 
 * **Contribute**: Found a bug or a typo? Feel free to open an Issue or submit a Pull Request! 
 
-[!IMPORTANT] Hardware Tip: Always remember that the Spresence Main Board pins operate at 1.8V. Use the Extension Board if you need to interface with standard 3.3V or 5V sensors!
+> [!IMPORTANT] Hardware Tip: Always remember that the Spresence Main Board pins operate at 1.8V. Use the Extension Board if you need to interface with standard 3.3V or 5V sensors!
+
+## 📚 References
+* [Sony Spresense Main Board](https://developer.spresense.sony-semicon.com/product-specifications#main-board) 
+
 
 
